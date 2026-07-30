@@ -76,4 +76,4 @@ Any Yahtzee bonus chips
 The player with the highest score wins. Tracking your personal high score is common, especially in solitaire play.
 
 _The information above is originally from the site: https://officialgamerules.org/game-rules/yahtzee/ and edited by yours truly._
-_This game tracks your personal high score._
+_This game tracks your personal high score for three games and then gives you a summary. Though, you will be given a chance to change your name each game._
